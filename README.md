@@ -1,16 +1,21 @@
-## Hi there 👋
+## Hi there, I'm Sidounia 👋
 
-<!--
-**sidtritisio/sidtritisio** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Founder of **Kindow International (ki)**
 
-Here are some ideas to get you started:
+AI-Driven Intelligence, Financial Strategy, and Consulting for Scaling Web3 Protocols.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Current Focus
+- Building Kindow International
+- Designing AI-driven intelligence systems for Web3 protocols
+- Exploring automated compliance and protocol analytics
+
+## Interests
+- Web3 infrastructure
+- Protocol analytics
+- Financial systems
+- AI automation
+
+## Location
+Chicago • Global
+
+   ⚡ Fun fact: I'm currently traveling across East Africa — currently in Nairobi.
