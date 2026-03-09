@@ -19,3 +19,7 @@ AI-Driven Intelligence, Financial Strategy, and Consulting for Scaling Web3 Prot
 Chicago • Global
 
    ⚡ Fun fact: I'm currently traveling across East Africa — currently in Nairobi.
+
+## Links
+
+- Website: https://kindowinternational.com
